@@ -1,4 +1,5 @@
 
+ 
 A predictive maintenance web application that estimates the **Remaining Useful Life (RUL)** of jet engines using NASA’s **CMAPSS turbofan engine dataset** and visualizes engine health through an interactive dashboard.
 
 ---
@@ -136,5 +137,3 @@ Practical industrial relevance
 📜 License
 
 This project is for educational and hackathon purposes.
-
-
